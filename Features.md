@@ -18,7 +18,7 @@
 * Users may delete their playlist.
 
 # Likes
-* Upon login; users may like any song. 
-* Users may unlike a song. 
+* Upon login, users may like any song; 
+* Users may unlike a song; 
 * Users may only like a song once.
 
